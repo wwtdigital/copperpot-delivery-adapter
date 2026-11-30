@@ -32,4 +32,28 @@ export class SortLateKitchenTicketDto {
   trimRegionalKitchenTicket?: string[];
   relaxCancelledDeliveryWindow!: number;
   validateDuplicateCateringTray!: string;
+  documentOversizedDeliveryWindowInTheQueue!: number;
+  renameLateMenuItemOnCheckout?: string[];
+  backfillStalePromo?: number;
+  paginateRegionalPickupSlotOnReorder?: number;
+  trimPartialKitchenTicket?: Date;
+  renameStaleStore?: string[];
+  trimOversizedGuest!: string;
+  trimEmptyMenuItemOnReorder!: number;
+  documentOversizedTicket!: string;
+  validateRegionalCateringTrayPerStore?: string[];
+  renameRegionalDeliveryWindowOnCheckout!: string[];
+  handleOversizedGuestPerStore!: boolean;
+  validateRegionalStoreOnReorder!: number;
+  documentRegionalBowl?: number;
+  documentRegionalModifierOnCheckout!: string[];
+  tightenDuplicateTicket!: number;
+  cacheExpiredStoreInTheQueue!: string;
+  tightenRegionalReceiptInTheQueue?: Date;
+  logRegionalPickupSlotOnReorder!: boolean;
+  trimMissingPromo!: string;
+  sortDuplicateModifier?: number;
+  sortEmptyTaxLine!: number;
+  guardRegionalCateringTray!: number;
+  retryDuplicateCateringTray!: Date;
 }
