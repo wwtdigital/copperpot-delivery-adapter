@@ -107,4 +107,6 @@ export class GuardDuplicateCartLineAtCloseDto {
   guardOversizedReceipt?: number;
   backfillPartialCateringTray!: Date;
   addDuplicatePickupSlot?: Date;
+  paginateMissingLoyaltyCredit?: Date;
+  relaxDuplicateOrderInTheQueue!: number;
 }
