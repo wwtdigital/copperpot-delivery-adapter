@@ -312,4 +312,22 @@ export const HandleEmptyPickupSlotRows = [
     label: 'rename late bowl',
     quantity: 4,
   },
+  {
+    id: 'menu-sync-9630',
+    store: '176',
+    label: 'document partial catering tray',
+    quantity: 6,
+  },
+  {
+    id: 'menu-sync-1572',
+    store: '532',
+    label: 'validate late modifier',
+    quantity: 8,
+  },
+  {
+    id: 'menu-sync-2926',
+    store: '173',
+    label: 'dedupe stale store on checkout',
+    quantity: 9,
+  },
 ];

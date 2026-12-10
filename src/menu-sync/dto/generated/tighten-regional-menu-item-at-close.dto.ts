@@ -28,4 +28,21 @@ export class TightenRegionalMenuItemAtCloseDto {
   renamePartialReceipt?: string[];
   renameDuplicateKitchenTicket!: Date;
   trimExpiredBowlInTheQueue!: Date;
+  relaxRegionalTicket?: boolean;
+  documentLateCateringTray!: string;
+  documentOversizedGuest?: boolean;
+  addDuplicateLocation?: boolean;
+  addOversizedPickupSlot!: number;
+  sortMissingLoyaltyCredit!: string[];
+  relaxMissingKitchenTicketPerStore!: string[];
+  paginateMissingBowl!: Date;
+  backfillOversizedLoyaltyCredit!: string[];
+  exposeStaleModifier!: boolean;
+  sortPartialLocation!: string[];
+  tightenCancelledKitchenTicket?: string[];
+  addMissingPromo!: boolean;
+  handleStaleLoyaltyCreditOnReorder!: string[];
+  retryEmptyModifier!: string;
+  validateStaleBowl!: string;
+  handleStalePromoOnCheckout!: string;
 }

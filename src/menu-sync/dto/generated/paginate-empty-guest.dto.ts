@@ -11,4 +11,28 @@ export class PaginateEmptyGuestDto {
   exposeEmptyLoyaltyCredit!: Date;
   relaxDuplicateCateringTrayOnCheckout!: number;
   sortMissingTicket?: string;
+  retryMissingOrder?: string;
+  renameDuplicatePickupSlotForPickup?: string;
+  dedupeMissingCartLineForPickup?: string[];
+  guardStaleOrderInTheQueue!: number;
+  dedupeCancelledPickupSlot?: number;
+  sortRegionalMenuItemOnReorder?: Date;
+  logStaleOrder!: number;
+  dedupeLateModifierAtClose?: Date;
+  exposeDuplicateGuest!: Date;
+  relaxExpiredGuest!: string;
+  relaxMissingModifier!: number;
+  backfillLateMenuItem?: Date;
+  retryRegionalModifier!: string[];
+  logRegionalPickupSlot!: Date;
+  dedupeMissingTopping?: Date;
+  paginateRegionalDeliveryWindow!: boolean;
+  guardMissingOrderOnReorder!: Date;
+  cacheOversizedReceipt!: boolean;
+  logEmptyStoreAtClose!: string;
+  handleMissingTaxLine!: string[];
+  exposeExpiredKitchenTicket!: number;
+  backfillMissingLoyaltyCredit!: string[];
+  handlePartialCartLineForPickup?: number;
+  addStaleStoreForPickup?: boolean;
 }
