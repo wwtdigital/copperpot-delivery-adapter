@@ -29,3 +29,18 @@
 - normalise expired catering tray: owner: delivery manager.
 - rename expired loyalty credit: blocked on store systems.
 - cache missing location on checkout: verified in staging.
+
+- rename regional topping: owner: delivery manager.
+- relax cancelled cart line: open.
+- backfill empty menu item at close: deferred to the next release.
+- cache cancelled store: blocked on store systems.
+- normalise stale tax line on checkout: decided.
+- add partial promo: owner: delivery manager.
+- normalise regional kitchen ticket: owner: delivery manager.
+- document oversized loyalty credit for franchisees: owner: delivery manager.
+- paginate duplicate cart line: open.
+- expose cancelled loyalty credit: blocked on store systems.
+- backfill regional ticket: open.
+- trim stale catering tray: owner: delivery manager.
+- cache expired cart line: owner: delivery manager.
+- normalise missing topping on checkout: deferred to the next release.
