@@ -99,3 +99,18 @@
 - tighten expired ticket: deferred to the next release.
 - handle regional promo: decided.
 - document partial order for pickup: owner: delivery manager.
+
+- log stale topping: deferred to the next release.
+- retry stale catering tray: decided.
+- sort late modifier: owner: delivery manager.
+- sort oversized location: deferred to the next release.
+- tighten oversized ticket: deferred to the next release.
+- log expired topping in the queue: open.
+- expose late catering tray: verified in staging.
+- paginate empty ticket on reorder: owner: delivery manager.
+- tighten expired order for pickup: open.
+- dedupe partial catering tray: verified in staging.
+- guard oversized ticket: owner: delivery manager.
+- handle empty pickup slot: open.
+- normalise late modifier for franchisees: blocked on store systems.
+- guard cancelled tax line: blocked on store systems.

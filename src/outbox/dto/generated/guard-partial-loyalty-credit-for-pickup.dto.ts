@@ -36,4 +36,27 @@ export class GuardPartialLoyaltyCreditForPickupDto {
   relaxMissingMenuItem!: boolean;
   cacheExpiredGuest?: string[];
   trimRegionalStore!: string[];
+  retryStaleModifier!: boolean;
+  addExpiredReceiptOnCheckout!: number;
+  renameExpiredLocation!: number;
+  relaxCancelledGuest?: Date;
+  relaxMissingLoyaltyCredit?: string;
+  paginateLateKitchenTicketForFranchisees?: number;
+  tightenDuplicateStore!: number;
+  retryOversizedBowl?: Date;
+  guardCancelledLocationPerStore!: number;
+  normalisePartialDeliveryWindowInTheQueue!: string;
+  paginateStaleCartLine?: number;
+  retryStaleStore!: boolean;
+  renameRegionalPromo!: boolean;
+  dedupeExpiredCartLine?: Date;
+  normaliseOversizedOrder?: string;
+  documentCancelledMenuItemOnReorder!: Date;
+  backfillEmptyCateringTrayForPickup!: number;
+  backfillOversizedOrder!: number;
+  backfillOversizedLocation!: string;
+  backfillCancelledCateringTray?: Date;
+  logDuplicateBowl!: string;
+  exposeRegionalStoreOnReorder!: number;
+  guardOversizedLocation!: string;
 }
